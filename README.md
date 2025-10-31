@@ -1,3 +1,21 @@
+# Restro Frontend
+
+Quick notes to run the frontend and configure integration with the backend.
+
+1. Create `.env` in this folder or set `REACT_APP_API_URL` in your environment. Example is in `.env.example`.
+
+2. Install and start (PowerShell):
+
+```powershell
+cd restro-frontend
+npm install
+# optional: set the backend URL for dev (only needed if not using proxy)
+# $env:REACT_APP_API_URL = 'http://localhost:5000'
+npm start
+```
+
+3. Development proxy
+- This project includes a `proxy` entry in `package.json` that forwards unknown requests to `http://localhost:5000`. That avoids CORS during local development.
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
