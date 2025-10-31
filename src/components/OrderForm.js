@@ -30,7 +30,8 @@ function OrderForm({ tables, menuItems }) {
     }
 
     try {
-      await axios.post("http://localhost:5000/api/orders", { tableId, items });
+      // use relative path; baseURL is set in src/index.js
+      await axios.post("/api/orders", { tableId, items });
       alert("✅ Order created successfully!");
       setTableId("");
       setItems([]);

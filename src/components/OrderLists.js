@@ -6,7 +6,8 @@ function OrderList() {
 
   // Fetch all orders on component mount
   useEffect(() => {
-    axios.get("http://localhost:5000/api/orders")
+    // use relative path; baseURL is set in src/index.js
+    axios.get("/api/orders")
       .then(res => setOrders(res.data))
       .catch(err => console.error(err));
   }, []);

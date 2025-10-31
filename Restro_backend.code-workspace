@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../Restro_backend"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"powershell.cwd": "Restro_frontend"
+	}
+}

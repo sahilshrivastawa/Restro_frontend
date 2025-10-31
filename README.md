@@ -10,12 +10,12 @@ Quick notes to run the frontend and configure integration with the backend.
 cd restro-frontend
 npm install
 # optional: set the backend URL for dev (only needed if not using proxy)
-# $env:REACT_APP_API_URL = 'http://localhost:5000'
+# $env:REACT_APP_API_URL = 'https://restro-backend-uxsb.onrender.com'
 npm start
 ```
 
 3. Development proxy
-- This project includes a `proxy` entry in `package.json` that forwards unknown requests to `http://localhost:5000`. That avoids CORS during local development.
+- This project includes a `proxy` entry in `package.json` that forwards unknown requests to `https://restro-backend-uxsb.onrender.com`. That avoids CORS during local development when using the development server.
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

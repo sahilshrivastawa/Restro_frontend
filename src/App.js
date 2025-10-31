@@ -17,7 +17,7 @@ function App() {
   const [reload, setReload] = useState(0);
 
   // New: centralize API base URL (override with REACT_APP_API_URL if needed)
-  const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
+  const API_URL = process.env.REACT_APP_API_URL || "https://restro-backend-uxsb.onrender.com";
 
   // Ensure axios uses the base URL so we can use relative paths (works with proxy too)
   useEffect(() => {
