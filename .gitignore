@@ -1,4 +1,12 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+node_modules/
+.env
+.DS_Store
+npm-debug.log
+build/
+dist/
+/.idea/
+.vscode/
+*.log# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
 /node_modules
